@@ -210,6 +210,8 @@ CySA+, C)CSA & C3SA - Certified Cybersecurity Analyst
 
 CCDA & CDA - Certified Cyber Defense Analyst
 
+CDCA - Cyber Defense Certified Analyst
+
 HTB CDSA - Hack The Box Certified Defensive Security Analyst
 
 C|SA, CCSA & CSA - Certified SOC Analyst
@@ -277,6 +279,8 @@ CM)IPS - Certified Master Intrusion Prevention Specialist
 CETH - Certified Enterprise Threat Hunter
 
 eCTHP - eLearnSecurity Certified Threat Hunting Professional
+
+CDETH - Certified Detection Engineer & Threat Hunter
 
 CRTS - Certified Red Team Specialist
 
