@@ -6,6 +6,13 @@ https://www.youtube.com/playlist?list=PL0RdRWQWldOAAKBqOVEutxKMP-a6CNoLY
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+**michalsoltysik.com - Official Brand Film**:
+
+michalsoltysik.com - Official Brand Film: https://www.youtube.com/watch?v=fy-MSHYUMgE<br>
+michalsoltysik.com - Official Brand Film (Short Version): https://www.youtube.com/watch?v=rEMHqwvlXBc<br>
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 **Michał Sołtysik - SANS DFIR Summit 2026 in Arlington, USA - My Speaker Experience**:
 
 <br>
