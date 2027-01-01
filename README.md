@@ -6,6 +6,118 @@ https://www.youtube.com/playlist?list=PL0RdRWQWldOAAKBqOVEutxKMP-a6CNoLY
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+Michał Sołtysik - SANS DFIR Summit 2026 in Arlington, USA - My Speaker Experience:
+
+<br>
+
+Title of the lecture: Breathes and Shuffles: Exposing Heuristic Blindspots in EDR Ransomware Detection Engines.
+
+Description of the lecture: Modern Endpoint Detection and Response (EDR) platforms heavily publicize their ability to block ransomware through real-time behavioral correlation, file-system telemetry, and API hooking. However, these detection layers rely on predictable heuristic metrics, such as high-frequency cryptographic API calls and linear directory traversing. This presentation demonstrates how progressive structural changes can completely blind enterprise defenses without changing the operational outcome of a simulation. Through an iterative, 22-stage analysis of a purpose-built evaluation agent, we map exactly how signature scanners and behavioral engines fail when confronted with execution-delay jitter, directory-walk elimination, and user-space stream transforms. We will reveal how shifting from standard API frameworks (like .NET CryptoStream) to custom, user-mode byte manipulation (ProcessFileStealth) easily neutralizes static heuristics. Furthermore, we demonstrate how avoiding recursive directory loops via flat enumeration techniques undercuts an EDR’s correlation logic. Attendees will walk away with concrete data on engine blind spots and practical testing methodology to validate their own defensive posture against low-and-slow execution vectors. The purpose of this research was to investigate whether changes in file and process behavior could expose blind spots in EDR ransomware detection. I discussed the development and testing of multiple ransomware iterations, the techniques used to evaluate EDR detection capabilities, the results observed during testing, and the implications for defensive security operations.
+
+<br>
+
+Content:
+
+Warsaw Chopin Airport (WAW).
+
+Chicago O'Hare International Airport (ORD).
+
+Ronald Reagan Washington National Airport (DCA).
+
+Hilton Arlington Rosslyn The Key.
+
+SANS DFIR Summit 2026.
+
+SANS DFIR Summit 2026 | Ransomware Track.
+
+SANS DFIR Summit 2026 | Speaker Introduction.
+
+SANS DFIR Summit 2026 | My Talk (Excerpts).
+
+SANS DFIR Summit 2026 | Q&A (Excerpt).
+
+SANS DFIR Summit 2026 | Feedback from the Summit Co-Chair.
+
+Ronald Reagan Washington National Airport (DCA).
+
+John F. Kennedy International Airport (JFK).
+
+Warsaw Chopin Airport (WAW).
+
+<br>
+
+URL: https://www.youtube.com/watch?v=K5D-WO1F8Yo
+
+Click to watch on YouTube:
+
+[![Michał Sołtysik - SANS DFIR Summit 2026 in Arlington, USA - My Speaker Experience](https://github.com/MichalSoltysikSOC/Cybersecurity-content-videos/blob/main/screenshots/ENG_YouTube_avatar_SANS_DFIR_Summit.png)](https://www.youtube.com/watch?v=K5D-WO1F8Yo)
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Michał Sołtysik - Exposing Heuristic Blindspots in EDR Ransomware Detection Engines (ENG):
+
+<br>
+
+Title of the lecture: Breathes and Shuffles: Exposing Heuristic Blindspots in EDR Ransomware Detection Engines.
+
+Description of the lecture: Modern Endpoint Detection and Response (EDR) platforms heavily publicize their ability to block ransomware through real-time behavioral correlation, file-system telemetry, and API hooking. However, these detection layers rely on predictable heuristic metrics, such as high-frequency cryptographic API calls and linear directory traversing. This presentation demonstrates how progressive structural changes can completely blind enterprise defenses without changing the operational outcome of a simulation. Through an iterative, 22-stage analysis of a purpose-built evaluation agent, we map exactly how signature scanners and behavioral engines fail when confronted with execution-delay jitter, directory-walk elimination, and user-space stream transforms. We will reveal how shifting from standard API frameworks (like .NET CryptoStream) to custom, user-mode byte manipulation (ProcessFileStealth) easily neutralizes static heuristics. Furthermore, we demonstrate how avoiding recursive directory loops via flat enumeration techniques undercuts an EDR’s correlation logic. Attendees will walk away with concrete data on engine blind spots and practical testing methodology to validate their own defensive posture against low-and-slow execution vectors. The purpose of this research was to investigate whether changes in file and process behavior could expose blind spots in EDR ransomware detection. I discussed the development and testing of multiple ransomware iterations, the techniques used to evaluate EDR detection capabilities, the results observed during testing, and the implications for defensive security operations.
+
+<br>
+
+Content:
+
+Research and Talk Objectives.
+
+Why Evasion Succeeds or Fails.
+
+Evasion Requirements - Supporting Data.
+
+The Role of Entropy in Malware Detection.
+
+Breaking the Entropy Heuristic.
+
+Independent Testing & Validation.
+
+Ransomware Discovery and Encryption Scope.
+
+Crucial Question #1 - How much time did the EDR need to detect the ransomware activity?
+
+Crucial Question #2 - Did the EDR prevent the files from being encrypted?
+
+Execution Timeline and Detection Outcome.
+
+Outcome.
+
+Crucial Question #3 - How many versions did it take to reach the full encryption scope?
+
+Crucial Question #3 - The Answer.
+
+Crucial Question #4 - What allowed the ransomware activity to succeed?
+
+Ransomware Evolution.
+
+Detection Engineering Must Be Environment-Specific.
+
+Assume the Adversary Knows Your EDR.
+
+Build Telemetry Around Your Environment.
+
+From Generic Rules to Evidence-Based Detection Engineering.
+
+Proof of successful ransomware encryption.
+
+Questions & Discussion.
+
+<br>
+
+URL: https://www.youtube.com/watch?v=Fn_rfyWzJDU
+
+Click to watch on YouTube:
+
+[![Michał Sołtysik - Exposing Heuristic Blindspots in EDR Ransomware Detection Engines (ENG)](https://github.com/MichalSoltysikSOC/Cybersecurity-content-videos/blob/main/screenshots/ENG_YouTube_avatar_SANS_DFIR_Summit.png)](https://www.youtube.com/watch?v=Fn_rfyWzJDU)
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 Michał Sołtysik - How Web Protocol Weaknesses Enable Layer 7 DoS Attacks (ENG):
 
 <br>
