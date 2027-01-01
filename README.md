@@ -1,12 +1,12 @@
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Cybersecurity content (in English and Polish):
+**Cybersecurity content (in English and Polish)**:
 
 https://www.youtube.com/playlist?list=PL0RdRWQWldOAAKBqOVEutxKMP-a6CNoLY
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Michał Sołtysik - SANS DFIR Summit 2026 in Arlington, USA - My Speaker Experience:
+**Michał Sołtysik - SANS DFIR Summit 2026 in Arlington, USA - My Speaker Experience**:
 
 <br>
 
@@ -54,7 +54,7 @@ Click to watch on YouTube:
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Michał Sołtysik - Exposing Heuristic Blindspots in EDR Ransomware Detection Engines (ENG):
+**Michał Sołtysik - Exposing Heuristic Blindspots in EDR Ransomware Detection Engines (ENG)**:
 
 <br>
 
@@ -118,7 +118,7 @@ Click to watch on YouTube:
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Michał Sołtysik - How Web Protocol Weaknesses Enable Layer 7 DoS Attacks (ENG):
+**Michał Sołtysik - How Web Protocol Weaknesses Enable Layer 7 DoS Attacks (ENG)**:
 
 <br>
 
@@ -180,7 +180,7 @@ Click to watch on YouTube:
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Michał Sołtysik - Deep packet inspection analyses - why the typical approach is not enough (ENG):
+**Michał Sołtysik - Deep packet inspection analyses - why the typical approach is not enough (ENG)**:
 
 <br>
 
@@ -220,7 +220,7 @@ Click to watch on YouTube:
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Michał Sołtysik - Deep Packet Inspection Analysis - Examining One Packet Killers (ENG):
+**Michał Sołtysik - Deep Packet Inspection Analysis - Examining One Packet Killers (ENG)**:
 
 <br>
 
@@ -282,7 +282,7 @@ Click to watch on YouTube:
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Michał Sołtysik - Remcos RAT threat analysis on Windows including IEC 60870-5-104 traffic (ENG):
+**Michał Sołtysik - Remcos RAT threat analysis on Windows including IEC 60870-5-104 traffic (ENG)**:
 
 <br>
 
